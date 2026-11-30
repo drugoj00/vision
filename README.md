@@ -16,13 +16,21 @@ Vision plays video, audio and TV channels from files, links, playlists, network 
 
 ## Download
 
-**Version 2.0.** [Vision-2.0.apk](https://github.com/drugoj00/vision/releases/download/v2.0/Vision-2.0.apk) · [Releases](https://github.com/drugoj00/vision/releases)
+**Version 3.0.** [Vision-3.0.apk](https://github.com/drugoj00/vision/releases/download/v3.0/Vision-3.0.apk) · [Releases](https://github.com/drugoj00/vision/releases)
 
-SHA-256: `e717f76c610eab8633a5d7c21286532cd703739e2a221f22ce055af14fcc5594`
+SHA-256: `33e6b964106ba60c9a341d48bed0fba1cef8dbce195aa3e48d0e292b513ed1ae`
 
 Not on Google Play: download the APK here. Android may warn about installing from an unknown source.
 
-## What's new in 2.0
+## What's new in 3.0
+
+- Magnet links open in Vision right away, no system "Open with" dialog (unless you picked a different mode yourself)
+- "All / Movies / Series" filter in History and Favorites
+- TMDB posters and ratings: enter your own free key in Settings → Sources and downloads
+- Detailed download notification in the shade: name, percent, its own progress bar and time left for each download
+- Fixed: Android's "not compatible with 16 KB memory pages" warning on newer devices
+
+## What was new in 2.0
 
 - Playlist wizard: add a link or a file from a phone by a QR code
 - Smooth work: channel tiles scroll without stutter, logos load in the background
