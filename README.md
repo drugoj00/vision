@@ -16,13 +16,37 @@ Vision plays video, audio and TV channels from files, links, playlists, network 
 
 ## Download
 
-**Version 3.0.** [Vision-3.0.apk](https://github.com/drugoj00/vision/releases/download/v3.0/Vision-3.0.apk) · [Releases](https://github.com/drugoj00/vision/releases)
+**Version 4.0.** [Vision-4.0.apk](https://github.com/drugoj00/vision/releases/download/v4.0/Vision-4.0.apk) · [Releases](https://github.com/drugoj00/vision/releases)
 
 SHA-256: `33e6b964106ba60c9a341d48bed0fba1cef8dbce195aa3e48d0e292b513ed1ae`
 
 Not on Google Play: download the APK here. Android may warn about installing from an unknown source.
 
-## What's new in 3.0
+## What's new in 4.0
+
+- “List” and “Compact” channel views are smoother, long names wrap to a new line
+- From the channel list the remote reaches the gear and the star, adds a channel to favorites and edits it
+- The list can be dragged with a mouse and scrolled with the wheel
+- Horizontal and vertical mirror are separate menu items
+- A “What Vision can do” screen appears after a fresh install
+- If an update cannot be verified, the app says so
+- Clearer switches: on is filled, off is outlined
+- Empty “Movies” and “Series” filters have their own messages
+- By default the app asks again how to open a new torrent
+- A removable “Open cinema” list: open Blender movies and a 1951 film
+- “Playlist rules” hide channels by a mark or sort them into categories
+- “Watch in…” opens a movie title in another app
+- External engine channel modes and a panel over Google TV search (off by default)
+- The built-in server now uses port 8190. If you connected on 8090, use the new address or set 8090 back in Settings
+- Names of third-party apps are replaced with neutral words
+
+**Fixed:**
+
+- A mouse click on the time next to the seek bar no longer jumps to the end of the movie
+- The row selected with the remote in list dialogs has a visible turquoise frame
+- “Clear list” is no longer cut off in portrait
+
+## What was new in 3.0
 
 - Magnet links open in Vision right away, no system "Open with" dialog (unless you picked a different mode yourself)
 - "All / Movies / Series" filter in History and Favorites
