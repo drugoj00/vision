@@ -39,6 +39,7 @@ Not on Google Play: download the APK here. Android may warn about installing fro
 - External engine channel modes and a panel over Google TV search (off by default)
 - The built-in server now uses port 8190. If you connected on 8090, use the new address or set 8090 back in Settings
 - Names of third-party apps are replaced with neutral words
+- Storage in Settings: SD, USB and hard drives with file system and free space, a clear reason when writing is not possible, buttons “Cache here”, “Downloads here” and “Access to all files”
 
 **Fixed:**
 
