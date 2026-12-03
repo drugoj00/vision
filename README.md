@@ -16,13 +16,23 @@ Vision plays video, audio and TV channels from files, links, playlists, network 
 
 ## Download
 
-**Version 4.0.** [Vision-4.0.apk](https://github.com/drugoj00/vision/releases/download/v4.0/Vision-4.0.apk) · [Releases](https://github.com/drugoj00/vision/releases)
+**Version 5.0.** [Vision-5.0.apk](https://github.com/drugoj00/vision/releases/download/v5.0/Vision-5.0.apk) · [Releases](https://github.com/drugoj00/vision/releases)
 
-SHA-256: `33e6b964106ba60c9a341d48bed0fba1cef8dbce195aa3e48d0e292b513ed1ae`
+SHA-256: `ef7dfc0b893b65d674b03f0c5e341c3eca7775ce8a00f77e9d3dfe9265d6eacf`
 
 Not on Google Play: download the APK here. Android may warn about installing from an unknown source.
 
-## What's new in 4.0
+## What's new in 5.0
+
+Your own picture as the home screen background: Settings, “General”, button “Your own picture”  
+If the system window for installing an update does not open, the app tries the ordinary install window and states a clear reason  
+If the update is refused, the update window has the buttons “Open file in installer” and “Save to Downloads”
+
+**Fixed:**
+
+Updating on TV boxes and car units silently hung when the system install window did not open
+
+## What was new in 4.0
 
 - “List” and “Compact” channel views are smoother, long names wrap to a new line
 - From the channel list the remote reaches the gear and the star, adds a channel to favorites and edits it
