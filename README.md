@@ -26,7 +26,8 @@ Not on Google Play: download the APK here. Android may warn about installing fro
 
 The Vision server is back on port 8090: apps that look for a server at 127.0.0.1:8090 connect without any setup  
 If another torrent server is already installed on the device, the Vision service turns on by itself and takes port 8090 as soon as it is free  
-For other apps, uploading a .torrent file and the download state were added; the list of torrents is kept after a restart, and removing a torrent removes it completely
+For other apps, uploading a .torrent file and the download state were added; the list of torrents is kept after a restart, and removing a torrent removes it completely  
+Vision fully replaces a separate torrent server: other apps need no input, and after the update the separate server can be deleted
 
 ## What was new in 5.0
 
