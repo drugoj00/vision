@@ -16,21 +16,27 @@ Vision plays video, audio and TV channels from files, links, playlists, network 
 
 ## Download
 
-**Version 5.0.** [Vision-5.0.apk](https://github.com/drugoj00/vision/releases/download/v5.0/Vision-5.0.apk) · [Releases](https://github.com/drugoj00/vision/releases)
+**Version 6.0.** [Vision-6.0.apk](https://github.com/drugoj00/vision/releases/download/v6.0/Vision-6.0.apk) · [Releases](https://github.com/drugoj00/vision/releases)
 
-SHA-256: `ef7dfc0b893b65d674b03f0c5e341c3eca7775ce8a00f77e9d3dfe9265d6eacf`
+SHA-256: `0c82a7dbf7a705ac43c463795d57db14f03b807d412b3463a5cd467a5f73a926`
 
 Not on Google Play: download the APK here. Android may warn about installing from an unknown source.
 
-## What's new in 5.0
+## What's new in 6.0
 
-Your own picture as the home screen background: Settings, “General”, button “Your own picture”  
-If the system window for installing an update does not open, the app tries the ordinary install window and states a clear reason  
-If the update is refused, the update window has the buttons “Open file in installer” and “Save to Downloads”
+The Vision server is back on port 8090: apps that look for a server at 127.0.0.1:8090 connect without any setup  
+If another torrent server is already installed on the device, the Vision service turns on by itself and takes port 8090 as soon as it is free  
+For other apps, uploading a .torrent file and the download state were added; the list of torrents is kept after a restart, and removing a torrent removes it completely
+
+## What was new in 5.0
+
+- Your own picture as the home screen background: Settings, “General”, button “Your own picture”
+- If the system window for installing an update does not open, the app tries the ordinary install window and states a clear reason
+- If the update is refused, the update window has the buttons “Open file in installer” and “Save to Downloads”
 
 **Fixed:**
 
-Updating on TV boxes and car units silently hung when the system install window did not open
+- Updating on TV boxes and car units silently hung when the system install window did not open
 
 ## What was new in 4.0
 
