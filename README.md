@@ -16,18 +16,22 @@ Vision plays video, audio and TV channels from files, links, playlists, network 
 
 ## Download
 
-**Version 6.0.** [Vision-6.0.apk](https://github.com/drugoj00/vision/releases/download/v6.0/Vision-6.0.apk) · [Releases](https://github.com/drugoj00/vision/releases)
+**Version 7.0.** [Vision-7.0.apk](https://github.com/drugoj00/vision/releases/download/v7.0/Vision-7.0.apk) · [Releases](https://github.com/drugoj00/vision/releases)
 
-SHA-256: `0c82a7dbf7a705ac43c463795d57db14f03b807d412b3463a5cd467a5f73a926`
+SHA-256: `1e802523bed529d4633cab34bfbece52a6dfb2b701eccc7d23dd05bc3be11ed9`
 
 Not on Google Play: download the APK here. Android may warn about installing from an unknown source.
 
-## What's new in 6.0
+## What's new in 7.0
 
-The Vision server is back on port 8090: apps that look for a server at 127.0.0.1:8090 connect without any setup  
-If another torrent server is already installed on the device, the Vision service turns on by itself and takes port 8090 as soon as it is free  
-For other apps, uploading a .torrent file and the download state were added; the list of torrents is kept after a restart, and removing a torrent removes it completely  
-Vision fully replaces a separate torrent server: other apps need no input, and after the update the separate server can be deleted
+Your own language: the interface can be translated into any language, including automatic translation (Settings, “General”, “Language”)  
+The “About” block is now the last one in the settings
+
+## What was new in 6.0
+- The Vision server is back on port 8090: apps that look for a server at 127.0.0.1:8090 connect without any setup
+- If another torrent server is already installed on the device, the Vision service turns on by itself and takes port 8090 as soon as it is free
+- For other apps, uploading a .torrent file and the download state were added; the list of torrents is kept after a restart, and removing a torrent removes it completely
+- Vision fully replaces a separate torrent server: other apps need no input, and after the update the separate server can be deleted
 
 ## What was new in 5.0
 
